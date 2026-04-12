@@ -1,160 +1,403 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Amit Semwal | Fraud & Risk Leader</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Showcase Your Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <h1>Global Fraud, Financial Crime & Risk Transformation Leader</h1>
-    <p class="subtitle">
-      Delivering enterprise-scale fraud platforms, regulated AI decisioning, and ~$250M fraud loss avoidance across 45+ countries
-    </p>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">Amit Semwal</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI enthusiast
+                </p>
+                <p class="hero-description">
+                    Transformation & Change management professional.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                   <!--
+                    <div class="profile-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                -->
+                <div class="profile-image">
+                    <img src="profile-image.jpg" alt="Profile Picture" class="profile-image" 
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <!--i class="fas fa-user" style="display: none;"></i>-->
+                </div>
+                    <div class="profile-info">
+                       <!--
+                        <h3>Amit Semwal</h3>
+                        <p>AI enhusiast</p>
+                        -->
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/amitsemwal"><i class="fab fa-linkedin"></i></a>
+                           <!--
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <div class="metrics">
-      <div class="card">$250M+<span>Fraud Loss Avoidance</span></div>
-      <div class="card">45+<span>Countries</span></div>
-      <div class="card">$100M+<span>Portfolio</span></div>
-      <div class="card">15B+<span>Decisions / Year</span></div>
+   
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <p>Some of my recent work</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                       <!--
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a> 
+                                <a href="https://mygenaiprj.streamlit.app/" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    -->
+                    </div>
+                    <div class="project-content">
+                        <h3>Plug the Fraud</h3>
+                        <p>A cutting edge Gen-AI solution to identify the Fraud modus operandi and suggest actionable insights to prevent Fraud.</p>
+                       
+                       
+                            <button class="youtube-button" onclick="openYouTubeVideo()">
+                                <i class="fab fa-youtube"></i>
+                                <span>Watch Demo</span>
+                            </button>
+                        <br> </br>
+
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Gemini API</span>
+                            
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <!--<div class="project-overlay">
+                            <div class="project-links">
+                                 <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://wonderlabs-mr2cmmbwwbfwwawfikrvt3.streamlit.app/" class="project-link"><i class="fab fa-github"></i></a> 
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                    <div class="project-content">
+                        <h3>Stock Analysis</h3>
+                        <p>A tool for seasoned investors, it analyzes a stock using Discounted Cash Flow method to provide stock valudation.</p>
+                        
+                        <button class="youtube-button" onclick="openLink()">
+                            <i class="fas fa-brain"></i>
+                            <span>Explore</span>
+                        </button>
+                    <br> </br>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Open AI API</span>
+                            
+                        </div>
+                    </div>
+                </div>
+
+            
+                <!-- Project 3 -->
+                 <!--
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile Task Manager</h3>
+                        <p>A cross-platform mobile application for task management with offline capabilities, team collaboration features, and intuitive UI design.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Redux</span>
+                            <span class="tech-tag">Expo</span>
+                        </div>
+                    </div>
+                </div>
+                -->
+                <!-- Project 4 -->
+                <!--
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Chat Assistant</h3>
+                        <p>An intelligent chatbot powered by machine learning algorithms. Features natural language processing, context awareness, and multi-language support.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">OpenAI API</span>
+                        </div>
+                    </div>
+                </div>
+                    -->
+                <!-- Project 5 -->
+                 <!--
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather App</h3>
+                        <p>A responsive weather application with location-based forecasts, interactive maps, and detailed weather analytics. Features clean, modern design.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API Integration</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">HTML5</span>
+                        </div>
+                    </div>
+                </div>
+                    -->
+                <!-- Project 6 -->
+                 <!--
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Browser Game</h3>
+                        <p>An engaging browser-based puzzle game with multiple levels, scoring system, and responsive design. Built with vanilla JavaScript and Canvas API.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Canvas API</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Web Audio</span>
+                        </div>
+                    </div>
+                </div>
+                    -->
+            </div>
+        </div>
+    </section>
+
+ <!-- About Section -->
+ <section id="about" class="about">
+    <div class="container">
+        <div class="section-header">
+            <h2>About Me</h2>
+            <p>Get to know me better</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>AI enthusiast - Transformation & Change Delivery</h3>
+                <p>
+                    Leading large scale transformation programs for large Global Banks, specializing in fraud prevention, risk management, and delivering solutions in the digital space.
+                </p>
+                <p>
+                    I also mentor future leaders as an AI Empowerment Ambassador, promoting adoption of intelligent automation and responsible AI within fruad, risk and compliance functions.
+                </p>
+
+                <div class="certifications-simple">
+                    <h4>Certifications</h4>
+                    <a href="https://www.credly.com/users/amit_semwal/badges" target="_blank" class="credly-link">
+                        <i class="fas fa-certificate"></i>
+                        <span>View My AI Badges</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+
+                 <!----
+                <h4>Skills & Technologies</h4>
+                <div class="skills">
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        -->
+        </div>
     </div>
-  </div>
 </section>
 
-<!-- EXECUTIVE SUMMARY -->
-<section class="section">
-  <div class="container">
-    <h2>Executive Summary</h2>
-    <p>
-      Senior executive with 20+ years of experience leading global fraud, financial crime, and risk transformation initiatives.
-      I operate at the intersection of fraud strategy, AI-driven decisioning, and platform modernization.
-    </p>
-  </div>
-</section>
 
-<!-- ACCOUNTABILITY -->
-<section class="section alt">
-  <div class="container">
-    <h2>Execution Accountability</h2>
-    <table>
-      <tr><th>Area</th><th>Role</th></tr>
-      <tr><td>Fraud Risk Appetite</td><td>Influenced</td></tr>
-      <tr><td>Fraud Outcomes</td><td><b>Owned</b></td></tr>
-      <tr><td>Platform Strategy</td><td><b>Owned</b></td></tr>
-      <tr><td>Investment ($100M+)</td><td><b>Owned</b></td></tr>
-      <tr><td>Regulatory Engagement</td><td>Partnered</td></tr>
-      <tr><td>AI Adoption</td><td>Governed</td></tr>
-    </table>
-  </div>
-</section>
 
-<!-- IMPACT -->
-<section class="section">
-  <div class="container">
-    <h2>Measured Business Impact</h2>
-    <ul>
-      <li>$250M annualized fraud loss avoidance</li>
-      <li>50–75% detection uplift</li>
-      <li>60% reduction in false positives</li>
-      <li>30% operating cost reduction</li>
-      <li>50% reduction in fraud-related calls</li>
-    </ul>
-  </div>
-</section>
 
-<!-- CASE STUDY -->
-<section class="section alt">
-  <div class="container">
-    <h2>Case Study: Global Fraud Platform</h2>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <!--
+                <p>Let's work together on your next project</p>
+                -->
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p> Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>amit.semwal@yahoo.co.in</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 9007880723</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bengaluru, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links-large">
+                       <!-- <a href="#" class="social-link"><i class="fab fa-github"></i></a>-->
+                        <a href="https://www.linkedin.com/in/amitsemwal" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <!--<a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>-->
+                    </div>
+                </div>
+                <!--
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                -->
+            </div>
+        </div>
+    </section>
 
-    <div class="grid">
-      <div>
-        <h3>Problem</h3>
-        <p>Fragmented fraud systems across 45+ countries</p>
-      </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Amit Semwal. All rights reserved.</p>
+               
+            </div>
+        </div>
+    </footer>
 
-      <div>
-        <h3>Approach</h3>
-        <p>Unified platform, AI scoring, cloud data architecture</p>
-      </div>
+    <script src="script.js"></script>
 
-      <div>
-        <h3>Constraints</h3>
-        <p>Regulation, legacy systems, high volumes</p>
-      </div>
-
-      <div>
-        <h3>Outcome</h3>
-        <p>$250M impact, 60% false-positive reduction</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- AI -->
-<section class="section">
-  <div class="container">
-    <h2>AI in Regulated Risk</h2>
-    <p>
-      Focused on explainability, governance, and production readiness of AI in fraud decisioning systems.
-    </p>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section class="section alt">
-  <div class="container">
-    <h2>Personal Projects</h2>
-
-    <div class="grid">
-      <div class="project">
-        <h3>AI Fraud Detection</h3>
-        <p>Prototype models for anomaly detection and scoring.</p>
-      </div>
-
-      <div class="project">
-        <h3>Agentic AI Risk Systems</h3>
-        <p>Framework for AI-driven fraud decision workflows.</p>
-      </div>
-
-      <div class="project">
-        <h3>Stock Valuation Tool</h3>
-        <p>Monte Carlo + multi-stage DCF model.</p>
-      </div>
-
-      <div class="project">
-        <h3>Options Arbitrage Scanner</h3>
-        <p>Real-time NIFTY arbitrage detection system.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- OPERATING STYLE -->
-<section class="section">
-  <div class="container">
-    <h2>Operating Style</h2>
-    <ul>
-      <li>Outcome-driven execution</li>
-      <li>Governance-first mindset</li>
-      <li>Balanced risk vs customer experience</li>
-      <li>Platform-first thinking</li>
-    </ul>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="hero small">
-  <div class="container">
-    <h2>Let’s Connect</h2>
-    <p>Open to enterprise fraud, risk, and AI transformation roles.</p>
-  </div>
-</section>
-
+    
 </body>
 </html>
